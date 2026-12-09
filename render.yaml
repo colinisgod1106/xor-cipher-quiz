@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: tcsh-xor-quiz
+    runtime: static
+    buildCommand: npm run build
+    staticPublishPath: public
+    envVars:
+      - key: QUIZ_DATA
+        sync: false

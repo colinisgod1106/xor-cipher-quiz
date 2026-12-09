@@ -1,0 +1,12 @@
+{
+  "name": "tcsh-xor-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "台中一中電研社 XOR 題目頁面（題目資料由 QUIZ_DATA 環境變數提供）",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
