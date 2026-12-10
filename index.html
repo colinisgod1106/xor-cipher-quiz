@@ -362,8 +362,8 @@ csInput.addEventListener('keydown',e=>{
  if(e.key==='Enter'){e.preventDefault();submitQuiz();return}
  if(csStatus!=='idle'||csDraining||e.metaKey||e.ctrlKey||e.altKey)return;
  const k=e.key;
- if(/^[0-9]$/.test(k)){e.preventDefault();csInsert(k)}
- else if(k==='Backspace'){e.preventDefault();if(csDigits[csActive])csClear(csActive);else if(csActive>0)csClear(csActive-1,true)}
+ // 數字交給 input 事件處理；若在 keydown 也手動插入，手機鍵盤會造成重複輸入。
+ if(k==='Backspace'){e.preventDefault();if(csDigits[csActive])csClear(csActive);else if(csActive>0)csClear(csActive-1,true)}
  else if(k==='Delete'){e.preventDefault();csClear(csActive)}
  else if(k==='ArrowLeft'){e.preventDefault();csActive=Math.max(csActive-1,0)}
  else if(k==='ArrowRight'){e.preventDefault();csActive=Math.min(csActive+1,N-1)}
