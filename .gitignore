@@ -1,8 +1,7 @@
-# 建置輸出：內含由 QUIZ_DATA 注入的題目資料，不進版本控制
+# 建置輸出
 public/
 
-# 僅供本機貼到 Render 後台使用；題目資料不進 repo
-QUIZ_DATA.json
+# 本機環境變數（現已不使用）
 .env
 
 node_modules/

@@ -4,6 +4,3 @@ services:
     runtime: static
     buildCommand: npm run build
     staticPublishPath: public
-    envVars:
-      - key: QUIZ_DATA
-        sync: false
