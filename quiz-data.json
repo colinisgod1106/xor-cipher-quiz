@@ -1,58 +1,58 @@
 {
   "578411": {
     "key": "0100",
-    "cipher": "3C2B36642D3764372D29342821"
+    "cipher": "30332D2721"
   },
   "578412": {
     "key": "0001",
-    "cipher": "7F7873737D74317A7468"
+    "cipher": "253C737865"
   },
   "578413": {
     "key": "0010",
-    "cipher": "56554D02515B4F404D4E51"
+    "cipher": "4043514710"
   },
   "578414": {
     "key": "0011",
-    "cipher": "52135A40130A04"
+    "cipher": "5240505A5A"
   },
   "578415": {
     "key": "0101",
-    "cipher": "3D302D753C2675263D3A2721"
+    "cipher": "3D302D6463"
   },
   "578416": {
     "key": "0110",
-    "cipher": "0D031F4614031603071215"
+    "cipher": "1403131503"
   },
   "578417": {
     "key": "0111",
-    "cipher": "041E1019161B571E045711160403"
+    "cipher": "1B1E101F03"
   },
   "578418": {
     "key": "1001",
-    "cipher": "FFF5F0E9B9F8B9EAEEF0EDFAF1"
+    "cipher": "FFF5F0E9EA"
   },
   "578419": {
     "key": "1010",
-    "cipher": "DECFCBC9C28AC5C4CF8AC8C3DE"
+    "cipher": "C6CFCBD8C4"
   },
   "578420": {
     "key": "1011",
-    "cipher": "D9D2CFC89BD6DAD0DE9BDAC9CF"
+    "cipher": "CBD2C3DED7"
   },
   "578421": {
     "key": "1100",
-    "cipher": "BEADA2A8A3A1ECA7A9B5ECBBA5A2BF"
+    "cipher": "AFA4ADA3BF"
   },
   "578422": {
     "key": "1101",
-    "cipher": "AEBCB0B8FDB6B8A4FDA9AAB4BEB8"
+    "cipher": "B9AFB4B1B1"
   },
   "578423": {
     "key": "1110",
-    "cipher": "8F9D8D8787CE9A81CE868B96"
+    "cipher": "8D868F9C9D"
   },
   "578424": {
     "key": "1111",
-    "cipher": "9D908B97DF91969D9D939A8C"
+    "cipher": "CD91969D8C"
   }
 }
