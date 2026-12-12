@@ -196,7 +196,7 @@ h2{font-size:clamp(34px,5vw,56px);line-height:1.2;letter-spacing:.08em}
 <div class="quiz-row"><span class="quiz-label">題目編號 / NUMBER</span><span class="quiz-code" id="quiz-number"></span></div>
 <div class="quiz-row"><span class="quiz-label">加密文章 / CIPHERTEXT (HEX)</span><span class="quiz-code" id="quiz-cipher"></span></div>
 <div class="quiz-row"><span class="quiz-label">XOR KEY</span><span class="quiz-key" id="quiz-key"></span></div>
-<p class="quiz-hint">加密方式：把每個字元的 ASCII 碼拆成兩個 4 位元（前四位與後四位），各自與同一個 4 位元二進位 key 做 XOR，再合回一個位元組。每篇文章使用不同的 key。解密時把密文每個位元組的兩個 4 位元再各 XOR 一次同一個 key，就會還原成原本的字元（XOR 做兩次會抵消）。密文以十六進位表示，位元組之間留一個空白，每十個位元組換一行。</p>
+<p class="quiz-hint">加密方式：把每個字元的 ASCII 碼拆成兩個 4 位元（前四位與後四位），各自與同一個 4 位元二進位 key 做 XOR，再合回一個位元組。每題使用不同的 key。解密時把密文每個位元組的兩個 4 位元再各 XOR 一次同一個 key，就會還原成原本的字元（XOR 做兩次會抵消）。密文以十六進位表示，位元組之間留一個空白，每十個位元組換一行。</p>
 <div class="quiz-actions"><button class="quiz-copy" id="quiz-copy" type="button">複製密文</button></div>
 </div>
 </div>
@@ -331,8 +331,7 @@ async function submitQuiz(){
  if(!item){
    csStatus='error';csRow.dataset.status='error';
    quizResult.classList.remove('show');
-   const nums=Object.keys(quizData);
-   quizMsg.textContent=`找不到這個編號，請輸入 ${nums.length?nums[0]+' 到 '+nums[nums.length-1]:'請稍後再試'}。`;
+   quizMsg.textContent='找不到這個編號，請再試一次。';
    const filled=csDigits.map((c,i)=>c?i:-1).filter(i=>i>=0).reverse();
    if(filled.length){
      csDraining=true;
